@@ -10,10 +10,10 @@ install:
 
 uninstall:
 	git pull
-	helm uninstall -i payment
-	helm uninstall -i shipping
-	helm uninstall -i user
-	helm uninstall -i cart
-	helm uninstall -i catalogue
-	helm uninstall -i frontend
+	helm uninstall payment
+	helm uninstall shipping
+	helm uninstall user
+	helm uninstall cart
+	helm uninstall catalogue
+	helm uninstall frontend
 
