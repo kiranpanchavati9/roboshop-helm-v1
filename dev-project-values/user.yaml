@@ -1,1 +1,5 @@
 appName: user
+configmapData:
+  MONGO: "true"
+  REDIS_URL: "redis://redis-dev.kiranpanchavati.online:6379"
+  MONGO_URL: "mongodb://mongodb-dev.kiranpanchavati.online:27017/users"
