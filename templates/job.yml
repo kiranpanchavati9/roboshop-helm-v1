@@ -1,9 +1,8 @@
-{{ if .Values.job.enabled | default false }}
-
+{{- if (.Values.job | default dict).enabled }}
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: { { .Values.appName } }-schema
+  name: {{ .Values.appName }}-schema
 spec:
   template:
     spec:
@@ -20,4 +19,4 @@ spec:
         {{- end }}
       restartPolicy: Never
   backoffLimit: 3
-  {{ end }}
+{{- end }}
