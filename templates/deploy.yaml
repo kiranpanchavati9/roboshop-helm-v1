@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: {{ .Values.appName }}
-          image: public.ecr.aws/w8x4g9h7/{{ .Values.projectName }}-v3/{{ .Values.appName }}
+          image: 798701233543.dkr.ecr.us-east-1.amazonaws.com/{{ .Values.appName }}:latest
           envFrom:
             - configMapRef:
                 name: {{ .Values.appName }}
