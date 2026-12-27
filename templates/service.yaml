@@ -6,13 +6,14 @@ metadata:
     project: {{ .Values.projectName }}
     app: {{ .Values.appName }}
 spec:
+  type: {{ .Values.serviceType }}
   selector:
     project: {{ .Values.projectName }}
     app: {{ .Values.appName }}
   ports:
     - name: http
-      port: {{ .Values.port }}
-      targetPort: {{ .Values.port }}
+      port: {{ .Values.appPort }}
+      targetPort: {{ .Values.appPort }}
       protocol: TCP
     {{- if eq .Values.appName "frontend" }}
     - name: metrics
