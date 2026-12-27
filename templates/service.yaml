@@ -10,3 +10,7 @@ spec:
   ports:
     - port: {{ .Values.appPort }}
       targetPort: {{ .Values.appPort }}
+    {{- if eq .Values.appName "frontend" }}
+    - port: 9113
+      targetPort: 9113
+    {{- end }}
