@@ -12,3 +12,6 @@ configmapData:
   SHIPPING_PORT: "8080"
   PAYMENT_HOST: "payment"
   PAYMENT_PORT: "8080"
+ingress:
+  enabled: true
+  host: frontend-dev.kiranpanchavati.in
